@@ -1,0 +1,6 @@
+config/
+logs/
+results/
+sample/
+sample 2/
+src/.env
